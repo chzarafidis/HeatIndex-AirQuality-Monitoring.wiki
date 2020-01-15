@@ -103,5 +103,5 @@
 - http://www.thermiair.gr/project/air-quality/
 
 ##Κριτήρια Αξιολόγησης Διαγωνισμού Ανοικτών Τεχνολογιών στην Εκπαίδευση
-[https://robotics.ellak.gr/kritiria/]
+- https://robotics.ellak.gr/kritiria/
 
