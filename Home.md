@@ -90,7 +90,7 @@
 - Ποιότητα αέρα
 - Εφαργμογές νέφους για καταγραφή μετρήσεων και οπτικοποίηση των δεδομένων
 - Παρόμοιες εφαρμογές που έχουν υλοποιηθεί
-- Μικρο-ελεγκτές https://github.com/chzarafidis/HeatIndex-AirQuality-Monitoring/wiki/%CE%9C%CE%B9%CE%BA%CF%81%CE%BF%CE%B5%CE%BB%CE%B5%CE%B3%CE%BA%CF%84%CE%AD%CF%82
+- [Μικροελεγκτές](https://github.com/chzarafidis/HeatIndex-AirQuality-Monitoring/wiki/%CE%9C%CE%B9%CE%BA%CF%81%CE%BF%CE%B5%CE%BB%CE%B5%CE%B3%CE%BA%CF%84%CE%AD%CF%82) 
 
 - Σύνδεση Arduino και Raspbierry
 - Αισθητήρες και επεκτάσεις λειτουργικότητας (Ethernet Shield, Solid state relay, Temperature & Humidity Sensor, Grove - Air quality sensor, Dust Sensor, LCD Screen
