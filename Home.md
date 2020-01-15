@@ -102,3 +102,6 @@
 - http://www.aerolab.mech.ntua.gr/Lessons/PT/Lectures/lecture5.pdf
 - http://www.thermiair.gr/project/air-quality/
 
+##Κριτήρια Αξιολόγησης Διαγωνισμού Ανοικτών Τεχνολογιών στην Εκπαίδευση
+[https://robotics.ellak.gr/kritiria/]
+
